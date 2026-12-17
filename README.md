@@ -1,4 +1,5 @@
 # 🎭 Regression & Visual Testing Framework / Playwright Docs
+[![Playwright Tests](https://github.com/AlinaSagir/playwright-docs-regression/actions/workflows/playwright.yml/badge.svg)](https://github.com/AlinaSagir/playwright-docs-regression/actions/workflows/playwright.yml)
 
 Набор автоматизированных тестов для портала документации [Playwright](https://playwright.dev/), построенный на базе **Playwright** и паттерна **Page Object Model (POM)**.
 
@@ -19,11 +20,11 @@
 ## 📁 Структура проекта
 
 ```text
-## 📁 Структура проекта
-
 playwright-docs-regression/
 ├── .github/workflows/
 │   └── playwright.yml              # Конфигурация CI/CD (GitHub Actions)
+├── assets/
+│   └── report.png                  # Скриншот HTML-отчёта для README
 ├── pages/                          # Page Object классы страниц
 │   ├── HomePage.js                 # Главная страница, шапка, переключатель темы
 │   ├── DocsPage.js                 # Страница документации и вкладки языков кода
@@ -34,7 +35,7 @@ playwright-docs-regression/
 │   ├── docs.spec.js                # Поиск с клавиатуры (Ctrl+K) и вкладки кода
 │   ├── mobile.spec.js              # Адаптивная вёрстка на мобильном вьюпорте (Pixel 7)
 │   ├── network.spec.js             # Перехват сетевых запросов и проверка ответов
-│   ├── archive-diff.spec.js        # Структурный и функциональный регресс: архив 2024 vs живой сайт
+│   ├── archive-diff.spec.js        # Сравнительный регресс: архив 2024 vs живой сайт
 │   └── visual.spec.js              # Попиксельные визуальные тесты с маскированием
 ├── playwright.config.js            # Конфигурация браузеров, таймаутов и путей скриншотов
 ├── package.json                    # Зависимости и скрипты запуска
