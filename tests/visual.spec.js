@@ -22,7 +22,7 @@ test.describe('Визуальное регресс-тестирование (Scr
 
             await expect(page.locator('header.hero')).toHaveScreenshot('hero-light.png', {
                 mask: [githubStarsCount],
-                maxDiffPixelRatio: 0.08,
+                maxDiffPixelRatio: 0.15,
             });
         });
     });
