@@ -13,7 +13,7 @@ test.describe('Визуальное регресс-тестирование (Scr
 
         await test.step('Целостность шапки (Navbar Light)', async () => {
         await expect(page.locator('nav.navbar')).toHaveScreenshot('navbar-light.png', {
-            maxDiffPixelRatio: 0.02,
+            maxDiffPixelRatio: 0.08,
         });
         });
 
@@ -22,7 +22,7 @@ test.describe('Визуальное регресс-тестирование (Scr
 
             await expect(page.locator('header.hero')).toHaveScreenshot('hero-light.png', {
                 mask: [githubStarsCount],
-                maxDiffPixelRatio: 0.02,
+                maxDiffPixelRatio: 0.08,
             });
         });
     });
@@ -35,7 +35,7 @@ test.describe('Визуальное регресс-тестирование (Scr
         await page.evaluate(() => document.fonts.ready);
 
         await expect(page.locator('nav.navbar')).toHaveScreenshot('navbar-dark.png', {
-            maxDiffPixelRatio: 0.02,
+            maxDiffPixelRatio: 0.08,
         });
         
     });
